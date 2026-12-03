@@ -41,7 +41,7 @@ Textura concreto al 18% de opacidad: clase `.texture-overlay` → `textura-concr
 | 5 | `speakers` | LAS VOCES QUE NOS INVITAN A ALZAR EL VUELO — 6 speakers (ocupa desde 18-nov-2026 el lugar de "Alzar el vuelo", antes de la Ficha) | Banda oscura + claro con textura |
 | 6 | `evento` | FICHA TÉCNICA — polaroid + fecha/lugar + temáticas + contadores (6 speakers) | Claro |
 | 7 | `prensa` | ENTREVISTAS Y PRENSA — grid de 10 tarjetas, se ven 6 y un botón ↓ despliega las otras 4 | Oscuro |
-| 8 | `partners` | NUESTROS PARTNERS — carrusel 38 logos (1 por slide, con enlace externo si hay URL) | Claro + textura |
+| 8 | `partners` | NUESTROS PARTNERS — carrusel 40 logos (1 por slide, con enlace externo si hay URL) | Claro + textura |
 | 9 | `auspiciadores` | ¿POR QUÉ SUMARSE COMO AUSPICIADOR? (2 polaroids rotadas) | Oscuro |
 | 10 | `beneficios` | BENEFICIOS — 4 en fila + form Formspree alianzas | Claro + textura |
 | 11 | `contacto` | CONTACTO — email + socials + foto | Oscuro |
@@ -185,7 +185,7 @@ blanco para fondo oscuro — la misma que usa `#que-es-tedx`).
 ## S08 Partners — arquitectura actual (oct-2026)
 
 `partnerSlides` = array explícito ordenado en `src/pages/index.astro` (frontmatter, junto a
-`prensa`). **1 logo por slide, 38 slides** (nov-2026: 14 + 15 nuevos; 24-nov: +9).
+`prensa`). **1 logo por slide, 40 slides** (nov-2026: 14 + 15 nuevos; 24-nov: +9; 26-nov: Bar Concepción; 3-dic: Creata y Erika Profe).
 Forma: `{ src, alt, tipo: "anfitrion"|"normal", categoria, url? }`. `url` opcional: sin ella
 el logo renderiza sin `<a>` (ver Pendientes de Contenido).
 
@@ -193,7 +193,7 @@ Categorías según Nata (nov-2026): **Institución Anfitriona** (UdeC), **Partne
 (Camanchaca, Lotería), **Partner Estratégico** (Bar Callejón) y **Partner Colaborador** (todos
 los demás — LINAC, TVU y CMAS bajaron de Estratégico; Casa Endless, VIC-UdeC, Grafitto y
 Sistémico dejaron "Impulsor"/"Pyme"). Orden: ese mismo; los nuevos van al final.
-Desktop: 5 visibles + flechas. Tablet: 3. Móvil: 1. Con 38 logos los puntos (`.partners-dots`)
+Desktop: 5 visibles + flechas. Tablet: 3. Móvil: 1. Con 40 logos los puntos (`.partners-dots`)
 hacen salto de línea (`flex-wrap`): en móvil quedan en 4 filas (38 puntos; en escritorio 34, uno por
 página de 5).
 
